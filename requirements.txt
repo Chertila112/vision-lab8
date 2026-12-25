@@ -1,0 +1,10 @@
+numpy
+opencv-python-headless
+scikit-learn
+pandas
+pillow
+matplotlib
+streamlit
+ipykernel
+nbconvert
+nbclient
